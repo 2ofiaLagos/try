@@ -1,0 +1,59 @@
+{
+  "servicios_idiomas": [
+    {
+      "id": 1,
+      "nombre": "Lengua Viva Perú",
+      "fundacion": 2011,
+      "director": "Marisol Quispe Huamán",
+      "idiomas_ofrecidos": ["Quechua", "Inglés"],
+      "modalidad": "Presencial y virtual",
+      "niveles": ["Básico", "Intermedio", "Avanzado"],
+      "duracion_ciclo": "12 semanas",
+      "ciudad_sede": "Cusco"
+    },
+    {
+      "id": 2,
+      "nombre": "Idiomas Andinos Internacional",
+      "fundacion": 2005,
+      "director": "Carlos Mamani Soria",
+      "idiomas_ofrecidos": ["Aimara", "Portugués", "Francés"],
+      "modalidad": "Semipresencial",
+      "niveles": ["Inicial", "Intermedio", "Superior"],
+      "duracion_ciclo": "10 semanas",
+      "ciudad_sede": "Puno"
+    },
+    {
+      "id": 3,
+      "nombre": "Centro Lingüístico Lima Norte",
+      "fundacion": 2018,
+      "director": "Gloria Sánchez Rojas",
+      "idiomas_ofrecidos": ["Inglés", "Mandarín", "Español para extranjeros"],
+      "modalidad": "Virtual",
+      "niveles": ["A1", "A2", "B1", "B2"],
+      "duracion_ciclo": "8 semanas",
+      "ciudad_sede": "Lima"
+    },
+    {
+      "id": 4,
+      "nombre": "Polyglot Andes",
+      "fundacion": 2014,
+      "director": "Javier Huertas Delgado",
+      "idiomas_ofrecidos": ["Aymara", "Inglés profesional", "Aleman"],
+      "modalidad": "Presencial",
+      "niveles": ["Preintermedio", "Intermedio", "Avanzado"],
+      "duracion_ciclo": "14 semanas",
+      "ciudad_sede": "Arequipa"
+    },
+    {
+      "id": 5,
+      "nombre": "Raíces Lingüísticas del Perú",
+      "fundacion": 2020,
+      "director": "Lucero Ticona Chura",
+      "idiomas_ofrecidos": ["Quechua del Sur", "Español como segunda lengua", "Francés"],
+      "modalidad": "Mixto (virtual + presencial)",
+      "niveles": ["Básico", "Medio", "Avanzado", "Conversación"],
+      "duracion_ciclo": "16 semanas",
+      "ciudad_sede": "Ayacucho"
+    }
+  ]
+}
